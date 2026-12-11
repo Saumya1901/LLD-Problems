@@ -26,35 +26,35 @@ public final class LogMessage {
         this.id = UUID.randomUUID();
     }
 
-    public UUID id() {
+    public UUID getId() {
         return id;
     }
 
-    public String content() {
+    public String getContent() {
         return content;
     }
 
-    public String namespace() {
+    public String getNamespace() {
         return namespace;
     }
 
-    public LogLevel level() {
+    public LogLevel getLevel() {
         return level;
     }
 
-    public Instant timestamp() {
+    public Instant getTimestamp() {
         return timestamp;
     }
 
-    public String trackingId() {
+    public String getTrackingId() {
         return trackingId;
     }
 
-    public String hostName() {
+    public String getHostName() {
         return hostName;
     }
 
-    public String instanceId() {
+    public String getInstanceId() {
         return instanceId;
     }
 
